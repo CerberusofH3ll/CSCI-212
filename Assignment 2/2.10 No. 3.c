@@ -1,0 +1,1 @@
+printf("%#010x represents the unsigned decimal integer %d\n", bitPattern, bitPattern);
